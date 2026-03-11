@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join GSA | Contact Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --primary-color: #006a4e; --secondary-color: #f1c40f; --bg-light: #f4f7f6; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Hind Siliguri', sans-serif; background-color: var(--bg-light); color: #333; }
+
+        .header { background: var(--primary-color); color: white; padding: 50px 20px; text-align: center; }
+        .header h1 { font-size: 30px; }
+        
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+
+        /* Form Styling */
+        .form-box { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+        .form-box h2 { color: var(--primary-color); margin-bottom: 20px; font-size: 22px; }
+        .input-group { margin-bottom: 15px; }
+        .input-group label { display: block; margin-bottom: 5px; font-weight: 600; }
+        .input-group input, .input-group select, .input-group textarea { 
+            width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px; font-family: inherit; 
+        }
+        .submit-btn { 
+            background: var(--primary-color); color: white; border: none; padding: 12px 25px; 
+            border-radius: 8px; cursor: pointer; font-weight: bold; width: 100%; transition: 0.3s; 
+        }
+        .submit-btn:hover { background: #004d39; }
+
+        /* Contact Info */
+        .contact-info { padding: 20px; }
+        .info-card { display: flex; align-items: center; gap: 15px; margin-bottom: 25px; }
+        .info-card i { font-size: 24px; color: var(--primary-color); background: white; padding: 15px; border-radius: 50%; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .info-text h4 { color: var(--primary-color); margin-bottom: 2px; }
+
+        @media (max-width: 768px) { .container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>GSA-এর সদস্য হন</h1>
+        <p>গাইবান্ধার শিক্ষার্থীদের বৃহত্তম প্ল্যাটফর্মে আপনাকে স্বাগতম</p>
+    </div>
+
+    <div class="container">
+        <div class="form-box">
+            <h2>সদস্যপদ আবেদন ফর্ম</h2>
+            <form action="#">
+                <div class="input-group">
+                    <label>আপনার নাম</label>
+                    <input type="text" placeholder="পুরো নাম লিখুন" required>
+                </div>
+                <div class="input-group">
+                    <label>ডিপার্টমেন্ট ও ব্যাচ</label>
+                    <input type="text" placeholder="উদা: CSE (242)" required>
+                </div>
+                <div class="input-group">
+                    <label>উপজেলা</label>
+                    <select required>
+                        <option value="">নির্বাচন করুন</option>
+                        <option>গাইবান্ধা সদর</option>
+                        <option>পলাশবাড়ী</option>
+                        <option>ফুলছড়ি</option>
+                        <option>সাদুল্লাপুর</option>
+                        <option>সুন্দরগঞ্জ</option>
+                        <option>গোবিন্দগঞ্জ</option>
+                        <option>সাঘাটা</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>ফেসবুক প্রোফাইল লিঙ্ক</label>
+                    <input type="url" placeholder="https://facebook.com/yourid">
+                </div>
+                <div class="input-group">
+                    <label>কেন সদস্য হতে চান?</label>
+                    <textarea rows="3" placeholder="সংক্ষেপে লিখুন"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">আবেদন জমা দিন</button>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>যোগাযোগের ঠিকানা</h2>
+            <p style="margin-bottom: 30px;">যেকোনো প্রয়োজনে আমাদের সাথে সরাসরি যোগাযোগ করতে পারেন।</p>
+            
+            <div class="info-card">
+                <i class="fas fa-location-dot"></i>
+                <div class="info-text">
+                    <h4>অফিস</h4>
+                    <p>ড্যাফোডিল স্মার্ট সিটি, বিরুলিয়া, সাভার।</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-envelope"></i>
+                <div class="info-text">
+                    <h4>ইমেইল</h4>
+                    <p>gsadiu5700@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-phone-alt"></i>
+                <div class="info-text">
+                    <h4>হেল্পলাইন</h4>
+                    <p>+8801707481066</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <i class="fab fa-facebook"></i>
+                <div class="info-text">
+                    <h4>ফেসবুক গ্রুপ</h4>
+                    <p>facebook.com/groups/gsadiu</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 30px; background: #1a1a1a; color: white;">
+        <p>&copy; ২০২৬ GSA - DIU | ঐক্যে গাইবান্ধা, প্রগতিতে আমরা</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constitution & Roles | GSA - DIU</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #006a4e;
+            --secondary-color: #f1c40f;
+            --bg-light: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Hind Siliguri', sans-serif; line-height: 1.6; background-color: var(--bg-light); color: #333; }
+
+        /* Header */
+        .header { background: var(--primary-color); color: white; padding: 60px 20px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .header h1 { font-size: clamp(28px, 5vw, 40px); margin-bottom: 10px; }
+        .header p { font-size: 18px; opacity: 0.9; }
+        .back-home { display: inline-block; margin-top: 20px; color: var(--secondary-color); text-decoration: none; font-weight: bold; border: 1px solid var(--secondary-color); padding: 8px 20px; border-radius: 25px; transition: 0.3s; }
+        .back-home:hover { background: var(--secondary-color); color: var(--primary-color); }
+
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+
+        /* Section Styling */
+        .section-box { background: var(--white); padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 30px; border-left: 5px solid var(--primary-color); }
+        .section-box h2 { color: var(--primary-color); margin-bottom: 15px; font-size: 24px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .section-box p { margin-bottom: 15px; text-align: justify; }
+        .section-box ul { list-style: none; margin-left: 10px; }
+        .section-box ul li { margin-bottom: 10px; position: relative; padding-left: 25px; }
+        .section-box ul li::before { content: "\f0a4"; font-family: "Font Awesome 5 Free"; font-weight: 900; position: absolute; left: 0; color: var(--primary-color); }
+
+        /* Committee Structure List */
+        .structure-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; background: #f9f9f9; padding: 20px; border-radius: 10px; }
+        .structure-list div { font-weight: 600; color: #444; }
+
+        /* Signatures */
+        .signature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 50px; text-align: center; }
+        .sig-item { border-top: 1px solid #333; padding-top: 10px; }
+        .sig-item strong { display: block; color: var(--primary-color); }
+
+        footer { background: #1a1a1a; color: white; text-align: center; padding: 30px; margin-top: 60px; }
+        
+        @media (max-width: 600px) { .section-box { padding: 20px; } }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>সংবিধান ও নীতিমালা</h1>
+        <p>গাইবান্ধা স্টুডেন্টস অ্যাসোসিয়েশন (GSA) - DIU</p>
+        <a href="index.html" class="back-home"><i class="fas fa-arrow-left"></i> মূল পাতায় ফিরে যান</a>
+    </div>
+
+    <div class="container">
+        
+        <div class="section-box">
+            <h2><i class="fas fa-info-circle"></i> ধারা ১ ও ২: নাম ও উদ্দেশ্য</h2>
+            <p><strong>নাম:</strong> এই সংগঠনের নাম <strong>গাইবান্ধা স্টুডেন্টস অ্যাসোসিয়েশন (GSA)</strong>। এটি ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটিতে অধ্যয়নরত গাইবান্ধা জেলার শিক্ষার্থীদের একটি অরাজনৈতিক ও স্বেচ্ছাসেবী সংগঠন।</p>
+            <p><strong>মূল লক্ষ্যসমূহ:</strong></p>
+            <ul>
+                <li>পারস্পরিক ঐক্য, ভ্রাতৃত্ববোধ ও সহযোগিতা বৃদ্ধি করা।</li>
+                <li>শিক্ষার্থীদের কল্যাণে সামাজিক, সাংস্কৃতিক ও শিক্ষামূলক কার্যক্রম পরিচালনা।</li>
+                <li>নতুন শিক্ষার্থীদের বিশ্ববিদ্যালয় জীবনে খাপ খাইয়ে নিতে সহায়তা করা।</li>
+                <li>যোগাযোগ ও নেটওয়ার্কিং বৃদ্ধি করা।</li>
+            </ul>
+        </div>
+
+        <div class="section-box">
+            <h2><i class="fas fa-gavel"></i> ধারা ৩ ও ৪: সদস্যপদ ও আচরণবিধি</h2>
+            <p>DIU-তে অধ্যয়নরত গাইবান্ধার যেকোনো শিক্ষার্থী সদস্য হতে পারবেন। তবে কিছু কঠোর নিয়ম পালনীয়:</p>
+            <ul>
+                <li>সংগঠনের নিয়ম ও শৃঙ্খলা মেনে চলা বাধ্যতামূলক।</li>
+                <li><strong>মাদকাসক্তি বা যেকোনো ধরনের ড্রাগ ব্যবহার সম্পূর্ণ নিষিদ্ধ।</strong></li>
+                <li>সংগঠনের ভাবমূর্তি ক্ষুণ্ণ করলে বা নীতিবিরোধী কাজে লিপ্ত হলে পদ থেকে বহিষ্কার করা হবে।</li>
+            </ul>
+        </div>
+
+        <div class="section-box">
+            <h2><i class="fas fa-user-shield"></i> ধারা ৫: স্টুডেন্ট অ্যাডভাইজার (Student Adviser)</h2>
+            <ul>
+                <li>এই পদটি শুধুমাত্র বর্তমান কমিটির জন্য প্রযোজ্য। পরবর্তী কমিটিতে এটি বিলুপ্ত বলে গণ্য হবে।</li>
+                <li>সংগঠনের সকল অফিসিয়াল কার্যক্রম ও অনুষ্ঠানের ক্ষেত্রে উনার অনুমতি গ্রহণ বাধ্যতামূলক।</li>
+            </ul>
+        </div>
+
+        <div class="section-box">
+            <h2><i class="fas fa-sitemap"></i> ধারা ৬: কমিটির কাঠামো</h2>
+            <div class="structure-list">
+                <div>১. Student Advisor</div>
+                <div>২. President</div>
+                <div>৩. Vice President</div>
+                <div>৪. General Secretary</div>
+                <div>৫. Joint GS</div>
+                <div>৬. Treasurer</div>
+                <div>৭. Organizing Secretary</div>
+                <div>৮. Press & Media</div>
+                <div>৯. Photographer</div>
+                <div>১০. Sports Secretary</div>
+                <div>১১. Cultural Secretary</div>
+                <div>১২. Graphics Designer</div>
+                <div>১৩. Area Reps</div>
+                <div>১৪. Executive Members</div>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <h2><i class="fas fa-tasks"></i> ধারা ৭ ও ৮: সভাপতি ও সাধারণ সম্পাদকের দায়িত্ব</h2>
+            <p><strong>সভাপতি:</strong> সংগঠনের সর্বোচ্চ নির্বাহী হিসেবে নেতৃত্ব দেবেন এবং সকল কার্যক্রমের তদারকি করবেন।</p>
+            <p><strong>সাধারণ সম্পাদক:</strong> প্রশাসনিক কার্যক্রম পরিচালনা করবেন এবং সভার সিদ্ধান্তসমূহ সমন্বয় করবেন।</p>
+        </div>
+
+        <div class="section-box">
+            <h2><i class="fas fa-hand-holding-usd"></i> ধারা ১১ ও ১২: আর্থিক ও অভ্যন্তরীণ সমাধান</h2>
+            <ul>
+                <li>স্বেচ্ছায় অনুদান বা ফান্ড রাইজিং-এর মাধ্যমে সংগঠনের অর্থ সংগৃহীত হবে।</li>
+                <li>আর্থিক লেনদেনে সর্বোচ্চ স্বচ্ছতা ও জবাবদিহিতা বজায় রাখতে হবে।</li>
+                <li>অভ্যন্তরীণ যেকোনো সমস্যা প্রথমে নিজেদের মধ্যে আলোচনার মাধ্যমে সমাধান করতে হবে।</li>
+            </ul>
+        </div>
+
+        <div class="signature-grid">
+            <div class="sig-item">
+                <strong>Rahmatul Kabir Rasel Sarker</strong>
+                Convener <br> Lecturer, CSE, DIU
+            </div>
+            <div class="sig-item">
+                <strong>Abu Sufian Sumon</strong>
+                Chief Adviser <br> Alumni, BBA, DIU
+            </div>
+            <div class="sig-item">
+                <strong>Md Safaet Zahangir</strong>
+                Adviser <br> Alumni, CSE, DIU
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; ২০২৬ GSA - DIU | ঐক্যে গাইবান্ধা, প্রগতিতে আমরা</p>
+    </footer>
+
+</body>
+</html>

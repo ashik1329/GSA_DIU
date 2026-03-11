@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSA | Gaibandha Students Association - DIU</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #006a4e; /* Deep Green */
+            --secondary-color: #f1c40f; /* Yellow */
+            --bg-light: #f4f7f6;
+            --text-dark: #2c3e50;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Hind Siliguri', sans-serif; line-height: 1.6; background-color: var(--bg-light); color: var(--text-dark); scroll-behavior: smooth; }
+
+        /* Navigation */
+        nav { background: var(--primary-color); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav .logo { color: white; font-size: 24px; font-weight: bold; letter-spacing: 1px; }
+        nav ul { list-style: none; display: flex; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        nav ul li a:hover { color: var(--secondary-color); }
+
+        /* Hero */
+        .hero { background: linear-gradient(45deg, rgba(0,106,78,0.9), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1523050853063-bd8012fec21b?auto=format&fit=crop&w=1350&q=80'); 
+                height: 50vh; background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 20px; }
+        .hero h1 { font-size: clamp(24px, 5vw, 40px); margin-bottom: 10px; }
+
+        .container { max-width: 1200px; margin: auto; padding: 50px 20px; }
+        h2.section-title { text-align: center; font-size: 32px; color: var(--primary-color); margin-bottom: 40px; position: relative; }
+        h2.section-title::after { content: ''; width: 70px; height: 4px; background: var(--secondary-color); position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); }
+
+        .committee-cat { margin-bottom: 50px; }
+        .committee-cat h3 { background: var(--primary-color); color: white; padding: 10px 25px; border-radius: 5px; display: inline-block; margin-bottom: 25px; font-size: 18px; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+        .member-card { background: var(--white); padding: 20px; border-radius: 12px; text-align: center; transition: 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid #eee; }
+        .member-card:hover { transform: translateY(-5px); border-color: var(--secondary-color); }
+        .member-card h4 { color: var(--primary-color); font-size: 18px; margin-bottom: 5px; }
+        .member-card p { font-size: 14px; color: #555; font-weight: 600; margin-bottom: 2px; }
+        .dept { font-size: 12px !important; color: #888 !important; display: block; }
+
+        /* Area Rep Table */
+        .table-wrapper { overflow-x: auto; background: white; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .rep-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+        .rep-table th, .rep-table td { padding: 15px; text-align: left; border-bottom: 1px solid #eee; }
+        .rep-table th { background: #f8f9fa; color: var(--primary-color); }
+
+        footer { background: #1a1a1a; color: white; text-align: center; padding: 30px; margin-top: 50px; }
+        
+        @media (max-width: 768px) { nav ul { display: none; } .hero h1 { font-size: 26px; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">GSA - DIU</div>
+       <ul>
+    <li><a href="index.html">হোম</a></li>
+    <li><a href="responsibilities.html">সংবিধান</a></li>
+    <li><a href="roles.html">সদস্যদের দায়িত্ব</a></li> </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>গাইবান্ধা স্টুডেন্টস অ্যাসোসিয়েশন (GSA)</h1>
+        <p>ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটি | কমিটি ২০২৬</p>
+    </section>
+
+    <div class="container" id="committee">
+        <h2 class="section-title">পূর্ণাঙ্গ কমিটি তালিকা</h2>
+
+        <div class="committee-cat">
+            <h3>উপদেষ্টামণ্ডলী ও কনভেনার</h3>
+            <div class="grid">
+                <div class="member-card"><h4>Rahmatul Kabir Rasel Sarker</h4><p>Convener</p><span class="dept">Lecturer, Dept. of CSE, DIU</span></div>
+                <div class="member-card"><h4>Abu Sufian Sumon</h4><p>Chief Adviser</p><span class="dept">Alumni, Dept. of BBA, DIU</span></div>
+                <div class="member-card"><h4>Md Safaet Zahangir</h4><p>Adviser</p><span class="dept">Alumni, Dept. of CSE, DIU</span></div>
+                <div class="member-card"><h4>Md. Sifat Sahriar</h4><p>Student Adviser</p><span class="dept">Department of CE (222)</span></div>
+            </div>
+        </div>
+
+        <div class="committee-cat">
+            <h3>কেন্দ্রীয় নেতৃবৃন্দ</h3>
+            <div class="grid">
+                <div class="member-card"><h4>Tashnimul Hasan Nuhash</h4><p>President</p><span class="dept">Dept. of CSE (232)</span></div>
+                <div class="member-card"><h4>Mahodi Rafat Rad</h4><p>Vice President</p><span class="dept">Dept. of SWE (232)</span></div>
+                <div class="member-card"><h4>Nh Mohan</h4><p>Vice President</p><span class="dept">Dept. of CE (232)</span></div>
+                <div class="member-card"><h4>Anisur Rahman Atik</h4><p>General Secretary</p><span class="dept">Dept. of SWE (242)</span></div>
+                <div class="member-card"><h4>Humayoun kabir</h4><p>Joint General Secretary</p><span class="dept">Dept. of TE (241)</span></div>
+                <div class="member-card"><h4>Sazzad Islam Shrabon</h4><p>Treasurer</p><span class="dept">Dept. of CSE (232)</span></div>
+                <div class="member-card"><h4>Arjun Shaha Rudro</h4><p>Assistant Treasurer</p><span class="dept">Dept. of BBA (242)</span></div>
+            </div>
+        </div>
+
+        <div class="committee-cat">
+            <h3>সাংগঠনিক উইং</h3>
+            <div class="grid">
+                <div class="member-card"><h4>Md.Ahsan Habib Ruhan</h4><p>Organizing Secretary</p><span class="dept">Dept. of BBA (253)</span></div>
+                <div class="member-card"><h4>Nibir Hossain Pramanik</h4><p>Assistant Organizing Secretary</p><span class="dept">Dept. of EEE (253)</span></div>
+                <div class="member-card"><h4>Md Fahim Shahriar</h4><p>Assistant Organizing Secretary</p><span class="dept">Dept. of CSE (251)</span></div>
+                <div class="member-card"><h4>MD.Ataur Rahman Sumon</h4><p>Assistant Organizing Secretary</p><span class="dept">Dept. of TE (251)</span></div>
+            </div>
+        </div>
+
+        <div class="committee-cat">
+            <h3>বিভাগীয় সম্পাদকবৃন্দ</h3>
+            <div class="grid">
+                <div class="member-card"><h4>A F M Israk Jower</h4><p>Press & Media Secretary</p><span class="dept">Dept. of BBA (253)</span></div>
+                <div class="member-card"><h4>MD.Saeed Al Shahab</h4><p>Asst. Press & Media Secretary</p><span class="dept">Dept. of LAW (242)</span></div>
+                <div class="member-card"><h4>MD.Shahria Hasan</h4><p>Photographer</p><span class="dept">Dept. of AGS (253)</span></div>
+                <div class="member-card"><h4>Sarthok Kumar Paul</h4><p>Assistant Photographer</p><span class="dept">Dept. of BBA (261)</span></div>
+                <div class="member-card"><h4>Rony Sarker</h4><p>Sports Secretary</p><span class="dept">Dept. of CSE (242)</span></div>
+                <div class="member-card"><h4>Md.Najmul Sarker</h4><p>Assistant Sports Secretary</p><span class="dept">Dept. of CSE (253)</span></div>
+                <div class="member-card"><h4>Hasnat Jahan Jerin</h4><p>Cultural Secretary</p><span class="dept">Dept. of ENG (232)</span></div>
+                <div class="member-card"><h4>Mahodi Hasan</h4><p>Assistant Cultural Secretary</p><span class="dept">Dept. of BBA (253)</span></div>
+            </div>
+        </div>
+
+        <div class="committee-cat">
+            <h3>উপজেলা প্রতিনিধি (Area Representatives)</h3>
+            <div class="table-wrapper">
+                <table class="rep-table">
+                    <thead><tr><th>উপজেলা</th><th>প্রতিনিধির নাম</th><th>বিভাগ ও ব্যাচ</th></tr></thead>
+                    <tbody>
+                        <tr><td>গাইবান্ধা সদর</td><td>Abu Sayed Khandakar Anondo</td><td>SWE (253)</td></tr>
+                        <tr><td>পলাশবাড়ী</td><td>Md. Morshed Mahmud Rahe</td><td>EEE (242)</td></tr>
+                        <tr><td>ফুলছড়ি</td><td>Md.Toufiqul Islam</td><td>CE (253)</td></tr>
+                        <tr><td>সাদুল্লাপুর</td><td>Hasan Utsho</td><td>CE (253)</td></tr>
+                        <tr><td>সুন্দরগঞ্জ</td><td>Moyaz Uddin Sweet</td><td>EEE (232)</td></tr>
+                        <tr><td>গোবিন্দগঞ্জ</td><td>Md.Shoyaeb Hossen Jenin</td><td>CE (252)</td></tr>
+                        <tr><td>সাঘাটা</td><td>Golam Mohammad Istiak</td><td>LLB (253)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="committee-cat">
+            <h3>কার্যনির্বাহী সদস্যবৃন্দ</h3>
+            <div class="grid">
+                <div class="member-card"><h4>Tripty Sarker</h4><span class="dept">Dept. of THM (242)</span></div>
+                <div class="member-card"><h4>Mir Ishrak Shakib Tommoy</h4><span class="dept">Dept. of SWE (261)</span></div>
+                <div class="member-card"><h4>Sajjadur Rahman Shovon</h4><span class="dept">Dept. of CSE (252)</span></div>
+                <div class="member-card"><h4>Md Ashikur Alom Sarkar</h4><span class="dept">Dept. of CSE (253)</span></div>
+                <div class="member-card"><h4>Saumik Chandra Sarkar</h4><span class="dept">Dept. of CSE (261)</span></div>
+                <div class="member-card"><h4>Sidratul Muntaha Mithun</h4><span class="dept">Dept. of MCT (261)</span></div>
+                <div class="member-card"><h4>Sarthok Kumar Paul</h4><span class="dept">Dept. of BBA (261)</span></div>
+                <div class="member-card"><h4>Kazi Hasibul Hasan Hasib</h4><span class="dept">Dept. of BRE (261)</span></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; ২০২৬ গাইবান্ধা স্টুডেন্টস অ্যাসোসিয়েশন (GSA) | ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটি</p>
+        <p style="font-size: 12px; color: #888; margin-top: 5px;">ঐক্যে গাইবান্ধা, প্রগতিতে আমরা</p>
+    </footer>
+
+</body>
+</html>

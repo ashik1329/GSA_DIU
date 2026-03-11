@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Roles | GSA - DIU</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #006a4e;
+            --secondary-color: #f1c40f;
+            --bg-light: #f1f3f2;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Hind Siliguri', sans-serif; background-color: var(--bg-light); color: #333; }
+
+        .header { background: linear-gradient(135deg, var(--primary-color), #004d39); color: white; padding: 60px 20px; text-align: center; }
+        .header h1 { font-size: 32px; margin-bottom: 10px; }
+        .nav-links { margin-top: 20px; }
+        .nav-links a { color: var(--secondary-color); text-decoration: none; font-weight: bold; padding: 0 15px; }
+
+        .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+
+        /* Role Card Style */
+        .role-section { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; }
+        
+        .role-card { 
+            background: var(--white); 
+            border-radius: 15px; 
+            overflow: hidden; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+            transition: 0.3s;
+            border-top: 4px solid var(--primary-color);
+        }
+        .role-card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+
+        .role-title { 
+            background: #f9fdfb; 
+            padding: 20px; 
+            display: flex; 
+            align-items: center; 
+            gap: 15px; 
+            border-bottom: 1px solid #eee; 
+        }
+        .role-title i { font-size: 24px; color: var(--primary-color); }
+        .role-title h3 { font-size: 20px; color: var(--primary-color); }
+
+        .role-content { padding: 20px; }
+        .role-content ul { list-style: none; }
+        .role-content ul li { 
+            margin-bottom: 12px; 
+            font-size: 15px; 
+            line-height: 1.5; 
+            padding-left: 25px; 
+            position: relative; 
+        }
+        .role-content ul li::before { 
+            content: "\f058"; 
+            font-family: "Font Awesome 5 Free"; 
+            font-weight: 900; 
+            position: absolute; 
+            left: 0; 
+            color: #27ae60; 
+        }
+
+        .highlight-box { 
+            background: var(--primary-color); 
+            color: white; 
+            padding: 30px; 
+            border-radius: 15px; 
+            text-align: center; 
+            margin-bottom: 40px; 
+        }
+
+        footer { background: #1a1a1a; color: white; text-align: center; padding: 30px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>সদস্যদের পদ ও নির্দিষ্ট দায়িত্বসমূহ</h1>
+        <p>গাইবান্ধা স্টুডেন্টস অ্যাসোসিয়েশন (GSA) | কমিটি ২০২৬</p>
+        <div class="nav-links">
+            <a href="index.html">হোম পেজ</a> | 
+            <a href="responsibilities.html">সংবিধান</a>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <div class="highlight-box">
+            <h2>দায়িত্ব পালনের মূল মন্ত্র</h2>
+            <p>"ব্যক্তিগত স্বার্থের ঊর্ধ্বে সংগঠনের স্বার্থকে প্রাধান্য দিয়ে গাইবান্ধার শিক্ষার্থীদের ঐক্যবদ্ধ রাখা।"</p>
+        </div>
+
+        <div class="role-section">
+            
+            <div class="role-card">
+                <div class="role-title">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>সভাপতি ও সাধারণ সম্পাদক</h3>
+                </div>
+                <div class="role-content">
+                    <ul>
+                        <li>সংগঠনের সকল পরিকল্পনা ও বাস্তবায়নে প্রধান ভূমিকা রাখা।</li>
+                        <li>সদস্যদের মধ্যে দায়িত্ব বণ্টন এবং কাজের তদারকি করা।</li>
+                        <li>বিশ্ববিদ্যালয় প্রশাসনের সাথে সুসম্পর্ক বজায় রাখা।</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="role-card">
+                <div class="role-title">
+                    <i class="fas fa-users-cog"></i>
+                    <h3>সাংগঠনিক সম্পাদকবৃন্দ</h3>
+                </div>
+                <div class="role-content">
+                    <ul>
+                        <li>নতুন সদস্য সংগ্রহ অভিযান পরিচালনা করা।</li>
+                        <li>ইভেন্ট বা প্রোগ্রামের জন্য ভেন্যু ও লজিস্টিক ম্যানেজমেন্ট।</li>
+                        <li>সকল মেম্বারদের উপস্থিতি নিশ্চিত করা।</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="role-card">
+                <div class="role-title">
+                    <i class="fas fa-vault"></i>
+                    <h3>কোষাধ্যক্ষ (Treasurer)</h3>
+                </div>
+                <div class="role-content">
+                    <ul>
+                        <li>সংগঠনের মেম্বারশিপ ফি ও ফান্ড সংগ্রহ করা।</li>
+                        <li>প্রতিটি খরচের রশিদ সংগ্রহ ও স্বচ্ছ হিসাব রাখা।</li>
+                        <li>বার্ষিক অডিট রিপোর্ট প্রস্তুত করা।</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="role-card">
+                <div class="role-title">
+                    <i class="fas fa-share-nodes"></i>
+                    <h3>প্রেস ও মিডিয়া উইং</h3>
+                </div>
+                <div class="role-content">
+                    <ul>
+                        <li>ফেসবুক পেজ ও গ্রুপের জন্য কন্টেন্ট তৈরি করা।</li>
+                        <li>সংবাদমাধ্যমে GSA-এর খবরাখবর পৌঁছে দেওয়া।</li>
+                        <li>অনলাইন প্রমোশন ও পাবলিক রিলেশন তদারকি করা।</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="role-card">
+                <div class="role-title">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>উপজেলা প্রতিনিধি</h3>
+                </div>
+                <div class="role-content">
+                    <ul>
+                        <li>নিজ নিজ উপজেলার শিক্ষার্থীদের ডাটাবেজ তৈরি করা।</li>
+                        <li>উপজেলার শিক্ষার্থীদের যেকোনো সমস্যায় সহায়তা করা।</li>
+                        <li>উপজেলা ভিত্তিক মিলনমেলার পরিকল্পনা করা।</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="role-card">
+                <div class="role-title">
+                    <i class="fas fa-user-check"></i>
+                    <h3>কার্যনির্বাহী সদস্য</h3>
+                </div>
+                <div class="role-content">
+                    <ul>
+                        <li>সংগঠনের মূল চালিকাশক্তি হিসেবে কাজ করা।</li>
+                        <li>ইভেন্টের সময় ভলান্টিয়ার হিসেবে শ্রম প্রদান।</li>
+                        <li>সংগঠনের সিদ্ধান্ত বাস্তবায়নে সক্রিয় অংশগ্রহণ।</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    
+
+    <footer>
+        <p>&copy; ২০২৬ GSA - DIU | ঐক্যে গাইবান্ধা, প্রগতিতে আমরা</p>
+    </footer>
+
+</body>
+</html>
